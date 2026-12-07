@@ -23,11 +23,11 @@ I'm a Forward Deployed Engineer at [Rill Data](https://www.rilldata.com), and on
 
 ### Latest writing
 
-<!-- BLOG-POST-LIST:START -->- [Cutting Token Overhead in a Multi-Agent System](https://rohithreddykota.com/blog/cutting-token-overhead-multi-agent-systems/)
+<!-- BLOG-POST-LIST:START -->- [When code is cheap, coordination is the bottleneck](https://rohithreddykota.com/blog/when-code-is-cheap-coordination-is-the-bottleneck/)
+- [Cutting Token Overhead in a Multi-Agent System](https://rohithreddykota.com/blog/cutting-token-overhead-multi-agent-systems/)
 - [vLLM model behavior, multi-GPU serving, and tool calling](https://rohithreddykota.com/blog/vllm-model-behavior-multi-gpu-tool-calling/)
 - [vLLM latency, routing, and autoscaling](https://rohithreddykota.com/blog/vllm-latency-routing-autoscaling/)
 - [If AI agents do the work, why open the app?](https://rohithreddykota.com/blog/the-app-was-the-interface/)
-- [Small values in wide integer columns: what ClickHouse, Snowflake, BigQuery, Redshift and Parquet actually store](https://rohithreddykota.com/blog/small-values-in-wide-integer-columns-olap-engines/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Open source
